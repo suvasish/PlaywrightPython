@@ -5,7 +5,14 @@
       "Bash(.venv/bin/pip show *)",
       "Bash(pip show *)",
       "Bash(git init *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(.venv/bin/pip freeze *)",
+      "Bash(git commit *)",
+      "Bash(git remote *)",
+      "Bash(git branch *)",
+      "Bash(git push *)",
+      "Bash(ssh-keygen *)",
+      "Bash(ssh *)"
     ]
   }
 }
